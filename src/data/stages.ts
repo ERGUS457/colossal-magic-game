@@ -1,0 +1,70 @@
+import type { StageConfig, StageId } from '../types/game';
+
+export const STAGES: Record<StageId, StageConfig> = {
+  citadel: {
+    id: 'citadel',
+    name: 'Ruined Citadel Courtyard',
+    subtitle: 'Royal Capital Outskirts',
+    description:
+      'Shattered limestone battlements and fluted ward pillars bathe in dusk light where ancient defense golems awaken.',
+    defaultGiantId: 'stone_titan',
+    arenaRadius: 85,
+    skyTopHex: 0x1e2942,
+    skyHorizonHex: 0xd96b38,
+    skyGlowHex: 0xffd28a,
+    fogHex: 0x5c3e3a,
+    fogDensity: 0.0045,
+    ambientHex: 0x6b7fa6,
+    ambientIntensity: 0.95,
+    sunHex: 0xffc680,
+    sunIntensity: 2.3,
+    sunPosition: [45, 55, -60],
+    accentHex: 0x3be8ff,
+  },
+  caldera: {
+    id: 'caldera',
+    name: 'Ashen Volcanic Caldera',
+    subtitle: 'Demon Wasteland',
+    description:
+      'Obsidian spires surround a molten crater laced with glowing magma fissures and rising ember storms.',
+    defaultGiantId: 'inferno_colossus',
+    arenaRadius: 85,
+    skyTopHex: 0x12080c,
+    skyHorizonHex: 0x7a1c14,
+    skyGlowHex: 0xff5519,
+    fogHex: 0x36110e,
+    fogDensity: 0.0055,
+    ambientHex: 0x994238,
+    ambientIntensity: 0.9,
+    sunHex: 0xff7847,
+    sunIntensity: 2.1,
+    sunPosition: [-35, 48, -50],
+    accentHex: 0xff6229,
+  },
+  glacier: {
+    id: 'glacier',
+    name: 'Astral Glacier Sanctum',
+    subtitle: 'Northern Mana Rift',
+    description:
+      'A frosted arcane seal beneath midnight aurora bands, ringed by translucent ice monoliths and hovering runic obelisks.',
+    defaultGiantId: 'astral_archon',
+    arenaRadius: 85,
+    skyTopHex: 0x071024,
+    skyHorizonHex: 0x113b5c,
+    skyGlowHex: 0x3bf0d5,
+    fogHex: 0x0d243b,
+    fogDensity: 0.0042,
+    ambientHex: 0x6aa8cf,
+    ambientIntensity: 1.0,
+    sunHex: 0x9ff6ff,
+    sunIntensity: 2.2,
+    sunPosition: [30, 62, 48],
+    accentHex: 0x3bf0d5,
+  },
+};
+
+export const STAGE_LIST: StageConfig[] = [
+  STAGES.citadel,
+  STAGES.caldera,
+  STAGES.glacier,
+];
